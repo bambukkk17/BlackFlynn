@@ -1,0 +1,41 @@
+
+# ============================================================
+# BLACK FLYNN GENERATED MODULE
+# Tool: python2-babel
+# Category: Custom
+# ============================================================
+
+
+function Invoke-BFpython2babel {
+
+
+param(
+[string]$Target
+)
+
+
+
+Write-Host ""
+Write-Host "================================="
+Write-Host " BLACK FLYNN MODULE"
+Write-Host "================================="
+
+Write-Host "[+] Tool: python2-babel"
+Write-Host "[+] Target: $Target"
+
+
+
+
+# Connector execution will be attached
+# by Tool Intelligence Engine
+
+
+
+}
+
+
+
+Export-ModuleMember 
+-Function Invoke-BFpython2babel
+
+

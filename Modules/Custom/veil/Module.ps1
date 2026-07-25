@@ -1,0 +1,41 @@
+
+# ============================================================
+# BLACK FLYNN GENERATED MODULE
+# Tool: veil
+# Category: Custom
+# ============================================================
+
+
+function Invoke-BFveil {
+
+
+param(
+[string]$Target
+)
+
+
+
+Write-Host ""
+Write-Host "================================="
+Write-Host " BLACK FLYNN MODULE"
+Write-Host "================================="
+
+Write-Host "[+] Tool: veil"
+Write-Host "[+] Target: $Target"
+
+
+
+
+# Connector execution will be attached
+# by Tool Intelligence Engine
+
+
+
+}
+
+
+
+Export-ModuleMember 
+-Function Invoke-BFveil
+
+

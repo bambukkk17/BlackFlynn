@@ -1,0 +1,167 @@
+
+<html>
+
+<head>
+
+<title>BlackFlynn Security Assessment</title>
+
+
+<style>
+
+body {
+
+font-family: Arial;
+
+margin:40px;
+
+}
+
+
+table {
+
+border-collapse:collapse;
+
+width:100%;
+
+}
+
+
+td,th {
+
+border:1px solid #ccc;
+
+padding:8px;
+
+}
+
+
+h1 {
+
+color:#222;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<h1>
+BLACKFLYNN SECURITY ASSESSMENT
+</h1>
+
+
+<h2>Target</h2>
+
+<p>192.168.0.159</p>
+
+
+<h2>Executive Summary</h2>
+
+
+<p>
+Total Findings:
+3
+</p>
+
+
+<p>
+High Risk:
+0
+</p>
+
+
+<p>
+Medium Risk:
+1
+</p>
+
+
+
+<h2>Findings</h2>
+
+
+<table>
+
+<tr>
+
+<th>Finding</th>
+
+<th>Severity</th>
+
+<th>Port</th>
+
+<th>Confidence</th>
+
+</tr>
+
+
+
+<tr>
+
+<td>RPC Exposure</td>
+
+<td>Medium</td>
+
+<td>135/tcp</td>
+
+<td>80%</td>
+
+</tr>
+
+<tr>
+
+<td>NetBIOS Exposure</td>
+
+<td>Medium</td>
+
+<td>139/tcp</td>
+
+<td>80%</td>
+
+</tr>
+
+<tr>
+
+<td>SMB Exposure</td>
+
+<td>High</td>
+
+<td>445/tcp</td>
+
+<td>90%</td>
+
+</tr>
+
+
+
+</table>
+
+
+
+<h2>Remediation Plan</h2>
+
+
+<ul>
+
+<li>Review RPC endpoint exposure</li><li>Restrict RPC access</li><li>Audit remote administration permissions</li><li>Disable NetBIOS over TCP/IP</li><li>Review legacy protocol usage</li><li>Replace legacy discovery methods</li><li>Review TCP 445 exposure</li><li>Restrict SMB access through firewall</li><li>Disable SMBv1 where present</li><li>Validate SMB signing configuration</li><li>Perform vulnerability re-scan</li>
+
+</ul>
+
+
+
+<p>
+Generated:
+07/23/2026 22:01:48
+</p>
+
+
+</body>
+
+</html>
+

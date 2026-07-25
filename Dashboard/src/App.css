@@ -1,0 +1,159 @@
+/* ==========================================
+ BLACKFLYNN SOC DASHBOARD STYLE
+========================================== */
+
+
+body {
+
+    margin:0;
+
+    background:#05070d;
+
+    color:white;
+
+    font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+}
+
+
+
+.header {
+
+    padding:30px;
+
+    background:#0b1220;
+
+    border-bottom:
+    1px solid #1f2937;
+
+}
+
+
+
+.header h1 {
+
+    margin:0;
+
+    font-size:32px;
+
+}
+
+
+
+.header p {
+
+    color:#94a3b8;
+
+}
+
+
+
+.dashboard {
+
+    padding:30px;
+
+}
+
+
+
+.cards {
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:20px;
+
+}
+
+
+
+.card {
+
+    background:#111827;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    border:
+    1px solid #1f2937;
+
+}
+
+
+
+.card h3 {
+
+    color:#94a3b8;
+
+    margin-top:0;
+
+}
+
+
+
+.card p {
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+
+
+.section {
+
+    margin-top:30px;
+
+    background:#111827;
+
+    padding:25px;
+
+    border-radius:12px;
+
+}
+
+
+
+table {
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+
+th {
+
+    text-align:left;
+
+    color:#94a3b8;
+
+}
+
+
+
+td,th {
+
+    padding:12px;
+
+    border-bottom:
+    1px solid #1f2937;
+
+}
+
+
+
+.status {
+
+    color:#22c55e;
+
+}

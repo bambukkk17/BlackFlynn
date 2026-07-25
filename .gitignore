@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+
+Output/
+Logs/
+Evidence/
+
+*.json
+*.xml
+
+.env
+
+.vscode/settings.json

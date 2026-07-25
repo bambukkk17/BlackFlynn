@@ -1,0 +1,152 @@
+
+<html>
+
+<head>
+
+<title>
+BlackFlynn Security Assessment
+</title>
+
+
+<style>
+
+body {
+font-family: Arial;
+margin:40px;
+}
+
+
+table {
+border-collapse:collapse;
+width:100%;
+}
+
+
+td,th {
+border:1px solid black;
+padding:8px;
+}
+
+
+</style>
+
+
+</head>
+
+
+<body>
+
+
+<h1>
+BlackFlynn Security Assessment
+</h1>
+
+
+<h2>
+Target:
+192.168.0.159
+</h2>
+
+
+<h3>
+Executive Summary
+</h3>
+
+
+<p>
+Total Findings:
+3
+</p>
+
+
+<p>
+Critical:
+0
+</p>
+
+
+<p>
+High:
+1
+</p>
+
+
+
+<h3>
+Findings
+</h3>
+
+
+<table>
+
+<tr>
+
+<th>
+Finding
+</th>
+
+<th>
+Severity
+</th>
+
+<th>
+Port
+</th>
+
+<th>
+Recommendation
+</th>
+
+
+</tr>
+
+
+
+<tr>
+
+<td>RPC Exposure</td>
+
+<td>Medium</td>
+
+<td>135/tcp</td>
+
+<td>Restrict RPC exposure and review access controls</td>
+
+</tr>
+
+
+
+<tr>
+
+<td>SMB Exposure</td>
+
+<td>High</td>
+
+<td>445/tcp</td>
+
+<td>Restrict SMB access, review firewall rules and validate patching</td>
+
+</tr>
+
+
+
+<tr>
+
+<td>HTTP Exposure</td>
+
+<td>Medium</td>
+
+<td>2869/tcp</td>
+
+<td>Run web vulnerability assessment</td>
+
+</tr>
+
+
+
+</table>
+
+</body>
+
+</html>
+
